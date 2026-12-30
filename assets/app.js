@@ -6,6 +6,13 @@ document.addEventListener('click', (ev) => {
   if (share) shareDeal(share);
 });
 
+// Light switch: remembered in this browser only.
+document.querySelector('.lights')?.addEventListener('click', () => {
+  const root = document.documentElement, dark = root.dataset.lights ? root.dataset.lights === 'off' : matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.lights = dark ? 'on' : 'off';
+  try { localStorage.setItem('lights', root.dataset.lights); } catch { /* private window: works until the page closes */ }
+});
+
 // Masthead: the price gets peeled off once, to show how it works.
 const hero = document.querySelector('.mast .tag');
 if (hero && !matchMedia('(prefers-reduced-motion:reduce)').matches) {

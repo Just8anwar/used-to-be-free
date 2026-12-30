@@ -56,11 +56,12 @@ function page(file, { title, desc, image = 'share/site.png', body, here = '' }) 
 <link rel="icon" href="${icon}">
 <link rel="preload" href="${up}fonts/alumni-sans-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${up}style.css?v=${v}">
+<script>document.documentElement.dataset.js="";try{const l=localStorage.getItem("lights");if(l)document.documentElement.dataset.lights=l}catch{}</script>
 <script type="module" src="${up}app.js?v=${v}"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the deals</a>
-<header class="top"><nav class="wrap" aria-label="Main"><a class="home" href="${up}"${here === 'home' ? ' aria-current="page"' : ''}>${esc(site.name)}</a>${nav.map(([h, t]) => `<a href="${up}${h}"${here === h ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></header>
+<header class="top"><nav class="wrap" aria-label="Main"><a class="home" href="${up}"${here === 'home' ? ' aria-current="page"' : ''}>${esc(site.name)}</a><button class="lights" type="button"><span class="off">Lights off</span><span class="on">Lights on</span></button>${nav.map(([h, t]) => `<a href="${up}${h}"${here === h ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></header>
 <main id="main">
 ${body(up)}
 </main>
