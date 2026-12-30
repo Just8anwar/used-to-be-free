@@ -1,0 +1,27 @@
+{
+  "id": "nyt-cooking-recipes",
+  "app": "NYT Cooking",
+  "company": "The New York Times",
+  "category": "News",
+  "feature": "Every recipe on the site",
+  "status": "limited",
+  "changed": "2017-06-28",
+  "price": {
+    "amount": 7.99,
+    "per": "month"
+  },
+  "plan": "NYT Cooking",
+  "stillFree": "A small number of recipes.",
+  "comment": "Step 1: preheat the oven. Step 2: preheat your card.",
+  "promo": "RECIPE NOT INCLUDED!",
+  "source": {
+    "title": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/york-times-launches-digital-subscriptions-213603076.html",
+    "checked": "2026-11-06"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id911422904",
+    "checked": "2026-12-30"
+  }
+}

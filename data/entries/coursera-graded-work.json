@@ -1,0 +1,27 @@
+{
+  "id": "coursera-graded-work",
+  "app": "Coursera",
+  "company": "Coursera",
+  "category": "Learning",
+  "feature": "Having your homework marked",
+  "status": "limited",
+  "changed": "2016-01",
+  "price": {
+    "amount": 35,
+    "per": "month"
+  },
+  "plan": "Coursera Plus",
+  "stillFree": "Videos on some courses, and financial aid if you apply.",
+  "comment": "Your grade is ready. Your wallet has been marked down.",
+  "promo": "RED PEN SOLD SEPARATELY!",
+  "source": {
+    "title": "Coursera blog",
+    "url": "https://blog.coursera.org/an-update-on-assessments-grades-and",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Coursera Plus",
+    "url": "https://www.coursera.org/courseraplus",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "lastpass-email-support",
+  "app": "LastPass",
+  "company": "LastPass",
+  "category": "Security",
+  "feature": "Email help when you are locked out",
+  "status": "paid",
+  "changed": "2021-08-23",
+  "price": {
+    "amount": 35.99,
+    "per": "year"
+  },
+  "plan": "LastPass Premium",
+  "stillFree": "The help pages and the user community.",
+  "comment": "Locked out? Try knocking louder.",
+  "promo": "HELP DESK: STAFF ONLY!",
+  "source": {
+    "title": "LastPass blog",
+    "url": "https://blog.lastpass.com/posts/changes-to-lastpass-free",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id324613447",
+    "checked": "2026-12-30"
+  }
+}

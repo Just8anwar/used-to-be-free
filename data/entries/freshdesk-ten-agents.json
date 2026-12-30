@@ -1,0 +1,28 @@
+{
+  "id": "freshdesk-ten-agents",
+  "app": "Freshdesk",
+  "company": "Freshworks",
+  "category": "Work and meetings",
+  "feature": "A help desk for 10 people",
+  "status": "limited",
+  "changed": "2024-11-15",
+  "price": {
+    "amount": 19,
+    "per": "user a month",
+    "note": "paid yearly"
+  },
+  "plan": "Freshdesk Growth",
+  "stillFree": "Two people, for six months.",
+  "comment": "Your ticket has been escalated to the billing department.",
+  "promo": "TAKE A NUMBER, THEN PAY!",
+  "source": {
+    "title": "Freshworks community",
+    "url": "https://community.freshworks.com/getting-started-11331/freshdesk-free-plan-40058",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Freshdesk pricing",
+    "url": "https://www.freshworks.com/freshdesk/pricing/",
+    "checked": "2026-12-30"
+  }
+}

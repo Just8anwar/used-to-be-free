@@ -1,0 +1,28 @@
+{
+  "id": "pushbullet-copy-paste",
+  "app": "Pushbullet",
+  "company": "Pushbullet",
+  "category": "Computers and phones",
+  "feature": "Copy on one device, paste on another",
+  "status": "paid",
+  "changed": "2015-12-01",
+  "price": {
+    "amount": 4.99,
+    "per": "month",
+    "note": "or $3.33 paid yearly"
+  },
+  "plan": "Pushbullet Pro",
+  "stillFree": "Sending links, plus 100 messages a month.",
+  "comment": "Ctrl+C. Ctrl+Fee.",
+  "promo": "PASTE NOT INCLUDED!",
+  "source": {
+    "title": "GSMArena",
+    "url": "https://m.gsmarena.com/pushbullet_announces_paid_pro_tier_which_incorporates_some_previously_free_features-blog-15063.php",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Pushbullet Pro",
+    "url": "https://www.pushbullet.com/pro",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "duolingo-energy",
+  "app": "Duolingo",
+  "company": "Duolingo",
+  "category": "Learning",
+  "feature": "Endless lessons if you made no mistakes",
+  "status": "limited",
+  "changed": "2025-07",
+  "price": {
+    "amount": 12.99,
+    "per": "month"
+  },
+  "plan": "Super Duolingo",
+  "stillFree": "25 energy at a time. Every exercise burns some, even right answers.",
+  "comment": "You were too good at Spanish. We have fixed that.",
+  "promo": "PERFECT SCORE? PAY MORE!",
+  "featured": true,
+  "source": {
+    "title": "Android Authority",
+    "url": "https://androidauthority.com/quitting-duolingo-energy-system-3599842",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id570060128",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bloomberg-website",
+  "app": "Bloomberg.com",
+  "company": "Bloomberg",
+  "category": "News",
+  "feature": "Reading the website",
+  "status": "limited",
+  "changed": "2018-05-02",
+  "price": {
+    "amount": 34.99,
+    "per": "month"
+  },
+  "plan": "Bloomberg Digital",
+  "stillFree": "The homepage and its headlines.",
+  "comment": "The first business lesson is always free.",
+  "promo": "BUY LOW, READ HIGH!",
+  "source": {
+    "title": "The Drum",
+    "url": "https://www.thedrum.com/news/2018/05/03/bloomberg-goes-behind-paywall-after-success-with-businessweek-subscription-model",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id281941097",
+    "checked": "2026-12-30"
+  }
+}

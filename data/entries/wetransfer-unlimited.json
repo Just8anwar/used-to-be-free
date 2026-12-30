@@ -1,0 +1,29 @@
+{
+  "id": "wetransfer-unlimited",
+  "app": "WeTransfer",
+  "company": "Bending Spoons",
+  "category": "Storage",
+  "feature": "As many transfers as you like",
+  "status": "limited",
+  "changed": "2024-12",
+  "price": {
+    "amount": 10,
+    "per": "month",
+    "note": "or $7 paid yearly"
+  },
+  "plan": "WeTransfer Starter",
+  "stillFree": "10 transfers or 3 GB every 30 days, whichever runs out first.",
+  "comment": "We transfer. You, less so.",
+  "promo": "10 ITEMS OR FEWER!",
+  "featured": true,
+  "source": {
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/?p=2933936",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Smash, a competitor that tracks the limits",
+    "url": "https://fromsmash.com/wetransfer/limits",
+    "checked": "2026-12-30"
+  }
+}

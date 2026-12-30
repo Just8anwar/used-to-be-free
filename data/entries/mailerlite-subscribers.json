@@ -1,0 +1,28 @@
+{
+  "id": "mailerlite-subscribers",
+  "app": "MailerLite",
+  "company": "MailerLite",
+  "category": "Work and meetings",
+  "feature": "Newsletters to more than 250 people",
+  "status": "limited",
+  "changed": "2026-06-16",
+  "price": {
+    "amount": 12,
+    "per": "month",
+    "note": "or $10.80 paid yearly"
+  },
+  "plan": "MailerLite Comfort",
+  "stillFree": "250 subscribers and 2,500 emails a month. It was 500 and 12,000.",
+  "comment": "Lite was always the plan.",
+  "promo": "NOW 50% LESS FREE!",
+  "source": {
+    "title": "MailerLite help centre",
+    "url": "https://www.mailerlite.com/help/free-plan-update-faq",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "MailerLite pricing",
+    "url": "https://www.mailerlite.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

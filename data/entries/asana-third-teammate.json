@@ -1,0 +1,28 @@
+{
+  "id": "asana-third-teammate",
+  "app": "Asana",
+  "company": "Asana",
+  "category": "Work and meetings",
+  "feature": "A team of more than two",
+  "status": "limited",
+  "changed": "2025-11-12",
+  "price": {
+    "amount": 13.49,
+    "per": "user a month",
+    "note": "or $10.99 paid yearly"
+  },
+  "plan": "Asana Starter",
+  "stillFree": "Two people on new accounts. Older accounts keep up to 10.",
+  "comment": "Teamwork makes the dream work. Two people max.",
+  "promo": "TABLE FOR TWO!",
+  "source": {
+    "title": "Findstack",
+    "url": "https://findstack.com/products/asana/reviews.md",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Asana pricing",
+    "url": "https://asana.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "capcut-auto-captions",
+  "app": "CapCut",
+  "company": "ByteDance",
+  "category": "Photo and video",
+  "feature": "Automatic captions",
+  "status": "limited",
+  "changed": "2025",
+  "price": {
+    "amount": 19.99,
+    "per": "month"
+  },
+  "plan": "CapCut Pro",
+  "stillFree": "One caption run a month, according to the May 2025 report.",
+  "comment": "[sad violin music] [cash register sound]",
+  "promo": "WORDS NOW EXTRA!",
+  "source": {
+    "title": "Android Authority",
+    "url": "https://androidauthority.com/i-am-ditching-capcut-3545614",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id1500855883",
+    "checked": "2026-12-30"
+  }
+}

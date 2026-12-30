@@ -1,0 +1,28 @@
+{
+  "id": "fusion-ten-documents",
+  "app": "Autodesk Fusion",
+  "company": "Autodesk",
+  "category": "Design",
+  "feature": "More than 10 editable designs at once",
+  "status": "limited",
+  "changed": "2021-01-19",
+  "price": {
+    "amount": 85,
+    "per": "month",
+    "note": "or $680 a year"
+  },
+  "plan": "Autodesk Fusion",
+  "stillFree": "10 editable designs for hobby use. Archive one to open another.",
+  "comment": "You can design anything, as long as it is only ten things.",
+  "promo": "TEN PARTS PER HOUSEHOLD!",
+  "source": {
+    "title": "Autodesk blog",
+    "url": "https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Autodesk blog",
+    "url": "https://www.autodesk.com/products/fusion-360/blog/fusion-subscription-types/",
+    "checked": "2026-12-30"
+  }
+}

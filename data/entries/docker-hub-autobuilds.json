@@ -1,0 +1,28 @@
+{
+  "id": "docker-hub-autobuilds",
+  "app": "Docker Hub",
+  "company": "Docker",
+  "category": "Developer tools",
+  "feature": "Automatic image builds",
+  "status": "paid",
+  "changed": "2021-06-18",
+  "price": {
+    "amount": 15,
+    "per": "user a month",
+    "note": "Team plan"
+  },
+  "plan": "Docker Team",
+  "stillFree": "Building it on your own computer, with your own electricity.",
+  "comment": "Crypto miners ruined it. Everyone else got the bill.",
+  "promo": "SOME ASSEMBLY REQUIRED!",
+  "source": {
+    "title": "Docker blog",
+    "url": "https://www.docker.com/blog/changes-to-docker-hub-autobuilds/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Docker pricing",
+    "url": "https://www.docker.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "dashlane-free-plan",
+  "app": "Dashlane",
+  "company": "Dashlane",
+  "category": "Security",
+  "feature": "The whole free plan",
+  "status": "paid",
+  "changed": "2025-09-16",
+  "price": {
+    "amount": 64.99,
+    "per": "year"
+  },
+  "plan": "Dashlane Premium",
+  "stillFree": "Nothing now. The way out closed in September 2026.",
+  "comment": "They remembered every password except the word free.",
+  "promo": "EVERYTHING MUST GO!",
+  "source": {
+    "title": "Dashlane blog",
+    "url": "https://www.dashlane.com/blog/dashlane-free-ending",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id517914548",
+    "checked": "2026-12-30"
+  }
+}

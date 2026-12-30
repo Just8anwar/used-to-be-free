@@ -1,0 +1,28 @@
+{
+  "id": "slack-ninety-days",
+  "app": "Slack",
+  "company": "Salesforce",
+  "category": "Work and meetings",
+  "feature": "Your latest 10,000 messages, at any age",
+  "status": "limited",
+  "changed": "2022-09-01",
+  "price": {
+    "amount": 8.75,
+    "per": "user a month",
+    "note": "or $7.25 paid yearly"
+  },
+  "plan": "Slack Pro",
+  "stillFree": "Only the last 90 days, however few messages you send.",
+  "comment": "Quiet teams used to keep years of chat. Quiet teams were the problem.",
+  "promo": "SMALL TALK, SHORT MEMORY!",
+  "source": {
+    "title": "Slack blog",
+    "url": "https://slack.com/intl/en-gb/blog/news/pricing-and-plan-updates",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Slack pricing",
+    "url": "https://slack.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

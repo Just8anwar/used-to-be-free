@@ -1,0 +1,28 @@
+{
+  "id": "splitwise-daily-expenses",
+  "app": "Splitwise",
+  "company": "Splitwise",
+  "category": "Money and shopping",
+  "feature": "Adding as many expenses as you like",
+  "status": "limited",
+  "changed": "2023-12",
+  "price": {
+    "amount": 4.99,
+    "per": "month"
+  },
+  "plan": "Splitwise Pro",
+  "stillFree": "About three or four expenses a day, with a wait between them.",
+  "comment": "Who paid for dinner? Better question: who is paying for Splitwise?",
+  "promo": "BILLS BY THE SLICE!",
+  "featured": true,
+  "source": {
+    "title": "ITVoice",
+    "url": "https://www.itvoice.in/splitwise-has-introduced-restrictions-on-the-number-of-free-expenses-users-can-add",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id458023433",
+    "checked": "2026-12-30"
+  }
+}

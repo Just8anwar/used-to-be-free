@@ -1,0 +1,27 @@
+{
+  "id": "reuters-website",
+  "app": "Reuters",
+  "company": "Thomson Reuters",
+  "category": "News",
+  "feature": "Reading the news with a free account",
+  "status": "limited",
+  "changed": "2024-10-01",
+  "price": {
+    "amount": 4,
+    "per": "month"
+  },
+  "plan": "Reuters subscription",
+  "stillFree": "Registering. That used to be enough.",
+  "comment": "Breaking news: you.",
+  "promo": "FRESH NEWS, SLICED DAILY!",
+  "source": {
+    "title": "London South East",
+    "url": "https://www.lse.co.uk/news/reuters-introduces-digital-subscriptions-for-1-a-week-d89vyys66twx7s8.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id602660809",
+    "checked": "2026-12-30"
+  }
+}

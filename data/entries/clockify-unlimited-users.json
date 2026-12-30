@@ -1,0 +1,28 @@
+{
+  "id": "clockify-unlimited-users",
+  "app": "Clockify",
+  "company": "CAKE.com",
+  "category": "Work and meetings",
+  "feature": "Unlimited users",
+  "status": "limited",
+  "changed": "2026-04",
+  "price": {
+    "amount": 3.99,
+    "per": "user a month",
+    "note": "paid yearly"
+  },
+  "plan": "Clockify Basic",
+  "stillFree": "Five people, one month of reports and PDF exports.",
+  "comment": "Time for a sixth colleague? Time is up.",
+  "promo": "FOREVER, WHILE STOCKS LAST!",
+  "source": {
+    "title": "CAKE.com blog",
+    "url": "https://cake.com/blog/?p=5014",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Clockify pricing",
+    "url": "https://clockify.me/pricing",
+    "checked": "2026-12-30"
+  }
+}

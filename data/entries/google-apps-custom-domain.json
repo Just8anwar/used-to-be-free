@@ -1,0 +1,28 @@
+{
+  "id": "google-apps-custom-domain",
+  "app": "Google Workspace",
+  "company": "Google",
+  "category": "Work and meetings",
+  "feature": "Gmail at your own web address",
+  "status": "paid",
+  "changed": "2012-12-06",
+  "price": {
+    "amount": 7,
+    "per": "user a month",
+    "note": "Business Starter, before promotions"
+  },
+  "plan": "Google Workspace Starter",
+  "stillFree": "Plain Gmail, with everyone else.",
+  "comment": "you@yourname.com, sponsored by you.",
+  "promo": "LAST FREE SEAT: SOLD!",
+  "source": {
+    "title": "InfoQ",
+    "url": "https://www.infoq.com/news/2013/01/google-drops-free-apps/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Google Workspace pricing",
+    "url": "https://workspace.google.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

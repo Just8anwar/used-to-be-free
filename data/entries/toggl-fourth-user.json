@@ -1,0 +1,28 @@
+{
+  "id": "toggl-fourth-user",
+  "app": "Toggl",
+  "company": "Toggl",
+  "category": "Work and meetings",
+  "feature": "A fourth and fifth teammate",
+  "status": "limited",
+  "changed": "2026-09-15",
+  "price": {
+    "amount": 9,
+    "per": "user a month",
+    "note": "paid yearly"
+  },
+  "plan": "Toggl Starter",
+  "stillFree": "Three people. Existing Toggl Track teams can stay put.",
+  "comment": "Time is money. They have started counting both.",
+  "promo": "MULTIPACK NOW SMALLER!",
+  "source": {
+    "title": "Demand Gen Playbook",
+    "url": "https://hackingdemand.com/blog/toggl-2-0-what-happened-to-toggl-track",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Toggl pricing",
+    "url": "https://toggl.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

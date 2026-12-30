@@ -1,0 +1,28 @@
+{
+  "id": "mediatr-license",
+  "app": "MediatR",
+  "company": "Lucky Penny Software",
+  "category": "Developer tools",
+  "feature": "Free use at bigger companies",
+  "status": "limited",
+  "changed": "2025-07-02",
+  "price": {
+    "amount": 50,
+    "per": "month",
+    "note": "1 to 10 developers"
+  },
+  "plan": "MediatR commercial",
+  "stillFree": "Companies and non-profits under $5 million a year.",
+  "comment": "It sends requests. This one is an invoice.",
+  "promo": "HANDLED, THEN BILLED!",
+  "source": {
+    "title": "Jimmy Bogard's blog",
+    "url": "https://www.jimmybogard.com/automapper-and-mediatr-commercial-editions-launch-today/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "MediatR",
+    "url": "https://mediatr.io/",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "notion-unlimited-blocks",
+  "app": "Notion",
+  "company": "Notion",
+  "category": "Notes and writing",
+  "feature": "Unlimited pages when you work alone",
+  "status": "limited",
+  "changed": "2026-11-23",
+  "price": {
+    "amount": 10,
+    "per": "user a month",
+    "note": "paid yearly"
+  },
+  "plan": "Notion Plus",
+  "stillFree": "5,000 blocks on new accounts. Older solo accounts are still unlimited.",
+  "comment": "Your second brain is full. Would you like a third?",
+  "promo": "BRAIN STORAGE EXTRA!",
+  "featured": true,
+  "source": {
+    "title": "Fast Company",
+    "url": "https://fastcompany.com/91654035/w_32",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Notion pricing",
+    "url": "https://www.notion.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

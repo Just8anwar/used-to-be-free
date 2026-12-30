@@ -1,0 +1,28 @@
+{
+  "id": "smartsheet-free-plan",
+  "app": "Smartsheet",
+  "company": "Smartsheet",
+  "category": "Work and meetings",
+  "feature": "The free plan",
+  "status": "paid",
+  "changed": "2024-08-28",
+  "price": {
+    "amount": 9,
+    "per": "user a month",
+    "note": "paid yearly"
+  },
+  "plan": "Smartsheet Pro",
+  "stillFree": "A trial. People who already had the free plan keep it.",
+  "comment": "=SUM(everything)",
+  "promo": "OLD CUSTOMERS ONLY!",
+  "source": {
+    "title": "Smartsheet help centre",
+    "url": "https://help.smartsheet.com/articles/2482687-free-plan",
+    "checked": "2026-12-24"
+  },
+  "priceSource": {
+    "title": "Smartsheet pricing",
+    "url": "https://www.smartsheet.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

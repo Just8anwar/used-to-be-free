@@ -1,0 +1,27 @@
+{
+  "id": "hootsuite-free-plan",
+  "app": "Hootsuite",
+  "company": "Hootsuite",
+  "category": "Social",
+  "feature": "The free plan",
+  "status": "paid",
+  "changed": "2023-03-31",
+  "price": {
+    "amount": 69,
+    "per": "month"
+  },
+  "plan": "Hootsuite Essentials",
+  "stillFree": "A 14-day trial.",
+  "comment": "The owl saw everything, including your budget.",
+  "promo": "WHO? YOU! PAY!",
+  "source": {
+    "title": "BetaKit",
+    "url": "https://betakit.com/?p=355728",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Hootsuite plans",
+    "url": "https://www.hootsuite.com/plans",
+    "checked": "2026-12-30"
+  }
+}

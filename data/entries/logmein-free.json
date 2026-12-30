@@ -1,0 +1,28 @@
+{
+  "id": "logmein-free",
+  "app": "LogMeIn",
+  "company": "GoTo",
+  "category": "Computers and phones",
+  "feature": "Reaching your own computer from far away",
+  "status": "paid",
+  "changed": "2014-01-21",
+  "price": {
+    "amount": 55,
+    "per": "month",
+    "note": "or $30 paid yearly, for 2 computers"
+  },
+  "plan": "LogMeIn Pro",
+  "stillFree": "Walking over to the computer.",
+  "comment": "LogMeIn. Actually, LogMeOut.",
+  "promo": "7 DAYS TO DECIDE!",
+  "source": {
+    "title": "Engadget",
+    "url": "https://www.engadget.com/2014/01/21/logmein-ignition-becomes-subscription-users-arent-happy/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "LogMeIn Pro",
+    "url": "https://www.logmein.com/products/pro",
+    "checked": "2026-12-30"
+  }
+}
