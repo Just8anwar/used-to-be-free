@@ -77,7 +77,7 @@ const priceBits = (p) => { const [a, b] = money(p.amount).split('.'); return { a
 function tag(e) {
   const { a, b, len } = priceBits(e.price);
   const num = Math.min(80, Math.round(300 / Math.max(len, 3)));
-  return `<button class="tag" type="button" aria-pressed="false" aria-label="${esc(`${e.feature} now costs ${priceText(e.price)}. Peel off the sticker to see the old price: free.`)}"><span class="free" aria-hidden="true">FREE</span><span class="sticker" aria-hidden="true"><span class="front"><span class="amount" style="--num:${num}cqh">${a}${b ? `<sup>${b}</sup>` : ''}</span><span class="per">${esc(perText(e.price.per))}</span></span><span class="flap"></span></span></button>`;
+  return `<button class="tag" type="button" aria-pressed="false" aria-label="${esc(`${e.feature} now costs ${priceText(e.price)}. Peel off the sticker to see the old price: free.`)}"><span class="free" aria-hidden="true">FREE</span><span class="sticker" aria-hidden="true"><span class="front"><span class="amount" style="--num:${num}cqh">${a}${b ? `<sup>${b}</sup>` : ''}</span><span class="per" style="--pe:${(width(perText(e.price.per), 1, 'body') + 0.4).toFixed(1)}">${esc(perText(e.price.per))}</span></span><span class="flap"></span></span></button>`;
 }
 const rail = (e) => `<p class="rail" style="--em:${(width(e.promo, 1, 'body') + 0.2).toFixed(1)}"><span>${esc(e.promo)}</span></p>`;
 const svg = (e) => `<svg viewBox="0 0 150 151" aria-hidden="true" focusable="false">${pack(e)}</svg>`;

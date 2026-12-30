@@ -30,13 +30,13 @@ sup{line-height:0}
 @media (max-width:599px){.top .home{flex-basis:100%;padding:.8rem 0 .2rem}.top .wrap{gap:0;justify-content:space-between;font-size:min(.95rem,3.9vw)}}
 
 /* the tag and its sticker: the one trick on this site */
-.tag{--p:0;position:relative;display:block;width:100%;height:var(--h,6.5rem);padding:0;border:0;border-radius:4px;background:var(--white);color:var(--blue);font:inherit;cursor:pointer;transform:rotate(var(--lean,-1.5deg));box-shadow:0 1px 0 #0a144522,0 7px 14px -5px #0a144555;transition:--p .5s cubic-bezier(.3,.8,.3,1);-webkit-tap-highlight-color:transparent;container-type:size}
+.tag{--p:0;position:relative;display:block;width:100%;height:var(--h,5.2rem);padding:0;border:0;border-radius:4px;background:var(--white);color:var(--blue);font:inherit;cursor:pointer;transform:rotate(var(--lean,-1.5deg));box-shadow:0 1px 0 #0a144522,0 7px 14px -5px #0a144555;transition:--p .5s cubic-bezier(.3,.8,.3,1);-webkit-tap-highlight-color:transparent;container-type:size}
 .tag .free{position:absolute;inset:0;display:grid;place-items:center;font:900 min(118cqh,64cqw)/.8 var(--loud);overflow:hidden}
-.sticker{position:absolute;inset:-7px 22% 12% -7px;transform:rotate(var(--slap,3deg));container-type:size;--k:calc(18px + var(--p)*(100cqw + 100cqh)*.84);--r:40px;filter:drop-shadow(0 2px 2px #0a144540)}
+.sticker{position:absolute;inset:-7px 17% 12% -7px;transform:rotate(var(--slap,3deg));container-type:size;--k:calc(18px + var(--p)*(100cqw + 100cqh)*.84);--r:32px;filter:drop-shadow(0 2px 2px #0a144540)}
 .front{position:absolute;inset:0;background:var(--price);color:var(--white);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 0 .1rem 10px;text-align:left;clip-path:polygon(0 0,calc(100cqw + 100cqh - var(--k)) 0,0 calc(100cqw + 100cqh - var(--k)));white-space:nowrap}
 .amount{font:900 var(--num,66cqh)/.8 var(--loud);display:flex;align-items:flex-start}
 .amount sup{font-size:.55em;line-height:.9;margin-left:.06em;vertical-align:baseline}
-.per{font-weight:700;font-size:.8rem;line-height:1.1;margin-top:.28rem}
+.per{font-weight:700;font-size:min(.8rem,calc((100cqw - 36px)/var(--pe,8)));line-height:1.1;margin-top:.28rem}
 .flap{position:absolute;left:calc(100cqw - var(--k));top:calc(100cqh - var(--k));width:100cqh;height:100cqw;clip-path:polygon(max(0px,calc(var(--k) - var(--r))) 0,var(--k) 0,0 var(--k),0 max(0px,calc(var(--k) - var(--r))));background:linear-gradient(135deg,#a9b6c6 calc((var(--k) - var(--r))/1.4142),#fff calc((var(--k) - var(--r)*.62)/1.4142),#eef3f8 calc((var(--k) - var(--r)*.3)/1.4142),#b9c6d4 calc(var(--k)/1.4142))}
 .tag[aria-pressed=true]{--p:1}
 @media (hover:hover){.tag:hover{--p:1}}
@@ -74,7 +74,7 @@ sup{line-height:0}
 .rail{position:relative;height:2rem;margin-inline:-9px;padding:0 9px;display:flex;align-items:center;font-weight:700;font-size:min(.86rem,calc((50vw - 36px)/var(--em,12)));line-height:1;white-space:nowrap}
 .rail::before{content:"";position:absolute;z-index:-1;left:-100vw;top:0;width:300vw;height:100%;background:linear-gradient(#aebdcd 0 5px,#fff 5px calc(100% - 4px),#d3deea 0);box-shadow:0 12px 16px -8px #0a144533}
 .rail span{position:relative;top:1px}
-.deal .tag{margin-top:3px;margin-bottom:.9rem;max-width:15.6rem;--lean:var(--l,-1.5deg)}
+.deal .tag{margin-top:3px;margin-bottom:.9rem;width:86%;max-width:12.2rem;--lean:var(--l,-1.5deg)}
 .deal:nth-child(3n){--l:1.5deg;--slap:-3deg}.deal:nth-child(4n+1){--l:-2.5deg;--slap:4.5deg}.deal:nth-child(5n+2){--l:.5deg;--slap:-2deg}
 .deal h2,.deal h3{font:700 1rem/1.25 var(--plain);text-wrap:pretty}
 .deal h2 a,.deal h3 a{text-decoration:none}
@@ -84,8 +84,8 @@ sup{line-height:0}
 .kind{font-weight:700;display:block}
 .wide{grid-column:1/-1}
 .wide .talker{display:block;align-self:center;font-weight:700;font-size:1.12rem;line-height:1.3;max-width:24ch;text-wrap:balance}
-.wide .tag{--h:8.75rem;max-width:28.75rem}
-.wide .per{font-size:1rem}
+.wide .tag{--h:6.8rem;max-width:20rem}
+.wide .per{font-size:min(.95rem,calc((100cqw - 36px)/var(--pe,8)))}
 .wide .amount{font-size:92cqh}
 .wide .tag .free,.one .tag .free{place-items:center end;padding-right:5%}
 @media (min-width:640px){.shelf{grid-template-columns:repeat(auto-fill,minmax(12.25rem,1fr))}.wide{grid-column:span 2}.deal{padding-inline:14px}.rail{margin-inline:-14px;padding-inline:14px;font-size:min(.86rem,calc(11.1rem/var(--em,12)))}.shelf{margin-inline:-14px}}
@@ -110,12 +110,12 @@ sup{line-height:0}
 .show .pack{height:auto}.show .pack svg{width:min(48vw,250px);height:min(48vw,250px)}
 .show .rail{margin-inline:0;padding:0;height:42px;font-size:1rem;color:var(--ink)}
 .show .rail::before{background:linear-gradient(#aebdcd 0 6px,#fff 6px 37px,#d3deea 37px)}
-.one .tag{--h:clamp(150px,42vw,230px);max-width:600px;margin-top:-2px;--slap:3deg}
-.one .deal .tag{--h:6.5rem;max-width:15.6rem;margin-top:3px}.one .deal .tag .free{place-items:center;padding:0}
+.one .tag{--h:clamp(120px,33vw,190px);max-width:min(88%,480px);margin-top:-2px;--slap:3deg}
+.one .deal .tag{--h:5.2rem;max-width:12.2rem;margin-top:3px}.one .deal .tag .free{place-items:center;padding:0}
 .show .tag{margin-bottom:2rem}
 .show::after{content:"";position:absolute;z-index:-2;left:-100vw;width:300vw;top:calc(min(48vw,250px) + 30px);bottom:0;background:var(--floor)}
-.one .sticker,.wide .sticker{--r:54px}.one .deal .sticker{--r:40px}
-.show .per{font-size:clamp(1rem,4vw,1.5rem)}
+.one .sticker,.wide .sticker{--r:44px}.one .deal .sticker{--r:32px}
+.show .per{font-size:min(clamp(.95rem,3.4vw,1.3rem),calc((100cqw - 36px)/var(--pe,8)))}
 .facts{background:var(--white);border-radius:4px;padding:.4rem clamp(1rem,2vw,1.8rem);box-shadow:0 10px 24px -14px #0a144566}
 .facts div{display:grid;grid-template-columns:7.6rem 1fr;gap:.8rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
 .facts div:last-child{border:0}
@@ -123,7 +123,7 @@ sup{line-height:0}
 .info{display:grid;gap:2rem;padding-top:.6rem}
 .poster{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 24px -14px #0a144566}
 @media (min-width:900px){
-.scene{--art:clamp(230px,18vw,340px);--th:clamp(180px,13vw,250px)}
+.scene{--art:clamp(230px,18vw,340px);--th:clamp(140px,10vw,200px)}
 .scene .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 clamp(2rem,4vw,6rem);align-items:end}
 .scene h1{font-size:clamp(4rem,6.6vw,8.4rem)}
 .words{position:relative;z-index:1}
