@@ -1,0 +1,28 @@
+{
+  "id": "prime-video-4k",
+  "app": "Prime Video",
+  "company": "Amazon",
+  "category": "Streaming",
+  "feature": "4K picture",
+  "status": "extra",
+  "changed": "2026-04-10",
+  "price": {
+    "amount": 4.99,
+    "per": "month",
+    "note": "on top of Prime"
+  },
+  "plan": "Prime Video Ultra",
+  "stillFree": "HD is still included with Prime.",
+  "comment": "Your TV has 8 million pixels. Amazon would like to rent you most of them.",
+  "promo": "FEWER PIXELS PER POUND!",
+  "source": {
+    "title": "About Amazon",
+    "url": "https://aboutamazon.com/news/entertainment/prime-video-ultra-ad-free-streaming-subscription",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "About Amazon",
+    "url": "https://aboutamazon.com/news/entertainment/prime-video-ultra-ad-free-streaming-subscription",
+    "checked": "2026-12-30"
+  }
+}

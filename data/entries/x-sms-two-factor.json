@@ -1,0 +1,29 @@
+{
+  "id": "x-sms-two-factor",
+  "app": "X (Twitter)",
+  "company": "X Corp",
+  "category": "Social",
+  "feature": "Login codes by text message",
+  "status": "paid",
+  "changed": "2023-03-20",
+  "price": {
+    "amount": 8,
+    "per": "month",
+    "note": "on the web"
+  },
+  "plan": "X Premium",
+  "coveredBy": "X Premium+",
+  "stillFree": "Authenticator apps and security keys, which are safer anyway.",
+  "comment": "The first security feature sold like a phone case.",
+  "promo": "SAFETY SOLD SEPARATELY!",
+  "source": {
+    "title": "X blog",
+    "url": "https://blog.x.com/en_us/topics/product/2023/an-update-on-two-factor-authentication-using-sms-on-twitter",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "X help centre",
+    "url": "https://help.x.com/en/using-x/x-premium",
+    "checked": "2026-12-30"
+  }
+}

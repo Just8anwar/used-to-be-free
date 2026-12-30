@@ -1,0 +1,28 @@
+{
+  "id": "nyt-mini-crossword",
+  "app": "NYT Games",
+  "company": "The New York Times",
+  "category": "Games",
+  "feature": "The Mini crossword",
+  "status": "paid",
+  "freeSince": "2014-08-21",
+  "changed": "2025-08",
+  "price": {
+    "amount": 5.99,
+    "per": "month"
+  },
+  "plan": "NYT Games",
+  "stillFree": "Wordle. Do not say it too loudly.",
+  "comment": "Five by five squares. That is about 24 cents a square.",
+  "promo": "FUN SIZE, FULL PRICE!",
+  "source": {
+    "title": "OpenCritic",
+    "url": "https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id307569751",
+    "checked": "2026-12-30"
+  }
+}

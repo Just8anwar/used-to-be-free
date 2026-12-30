@@ -1,0 +1,28 @@
+{
+  "id": "playstation-online-play",
+  "app": "PlayStation",
+  "company": "Sony",
+  "category": "Games",
+  "feature": "Playing online",
+  "status": "paid",
+  "changed": "2013",
+  "price": {
+    "amount": 10.99,
+    "per": "month",
+    "note": "or $79.99 a year"
+  },
+  "plan": "PlayStation Plus Essential",
+  "stillFree": "Most free-to-play games. On PS3, playing online cost nothing. From PS4 on, it does.",
+  "comment": "You bought the console, the game and the internet. So close.",
+  "promo": "PLAYERS SOLD SEPARATELY!",
+  "source": {
+    "title": "GamesBeat",
+    "url": "https://gamesbeat.com/but-theres-a-catch-sony-is-charging-for-multiplayer-on-playstation-4/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "PlayStation Plus",
+    "url": "https://www.playstation.com/en-us/ps-plus/",
+    "checked": "2026-10-27"
+  }
+}

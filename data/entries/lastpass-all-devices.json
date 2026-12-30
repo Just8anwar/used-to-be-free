@@ -1,0 +1,27 @@
+{
+  "id": "lastpass-all-devices",
+  "app": "LastPass",
+  "company": "LastPass",
+  "category": "Security",
+  "feature": "Passwords on both phone and computer",
+  "status": "limited",
+  "changed": "2021-03-16",
+  "price": {
+    "amount": 35.99,
+    "per": "year"
+  },
+  "plan": "LastPass Premium",
+  "stillFree": "Computers or mobile. Pick one, like it is 2006.",
+  "comment": "Your passwords are safe from everyone, including you on your phone.",
+  "promo": "CHOOSE ANY ONE!",
+  "source": {
+    "title": "LastPass blog",
+    "url": "https://blog.lastpass.com/posts/changes-to-lastpass-free",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id324613447",
+    "checked": "2026-12-30"
+  }
+}

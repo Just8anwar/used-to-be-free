@@ -1,0 +1,28 @@
+{
+  "id": "zoom-one-on-one-calls",
+  "app": "Zoom",
+  "company": "Zoom",
+  "category": "Work and meetings",
+  "feature": "Long one-on-one calls",
+  "status": "limited",
+  "changed": "2022-05-02",
+  "price": {
+    "amount": 16.99,
+    "per": "user a month",
+    "note": "or $14.16 paid yearly"
+  },
+  "plan": "Zoom Pro",
+  "stillFree": "40 minutes. It used to be 30 hours.",
+  "comment": "Finally, a feature that ends the meeting. Nobody was thankful.",
+  "promo": "97% LESS CALL!",
+  "source": {
+    "title": "BetaNews",
+    "url": "https://betanews.com/2022/04/26/zoom-is-slashing-the-length-of-free-1-on-1-meetings-from-may",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Zoom pricing",
+    "url": "https://zoom.us/pricing",
+    "checked": "2026-10-27"
+  }
+}

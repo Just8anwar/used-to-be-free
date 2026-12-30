@@ -1,0 +1,16 @@
+{
+  "name": "used-to-be-free",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The weekly flyer of app features that used to be free.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "links": "node scripts/links.mjs",
+    "test": "node --test",
+    "build": "node build.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2", "opentype.js": "1.3.4" }
+}

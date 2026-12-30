@@ -1,0 +1,28 @@
+{
+  "id": "quizlet-learn-mode",
+  "app": "Quizlet",
+  "company": "Quizlet",
+  "category": "Learning",
+  "feature": "Learn mode and practice tests",
+  "status": "limited",
+  "changed": "2022",
+  "price": {
+    "amount": 35.99,
+    "per": "year",
+    "note": "and even Plus has monthly caps"
+  },
+  "plan": "Quizlet Plus",
+  "stillFree": "Flashcards and Match, plus a few rounds of Learn as a taste.",
+  "comment": "Pop quiz: who charges students in exam week?",
+  "promo": "BACK TO SCHOOL PRICES!",
+  "source": {
+    "title": "The Catalyst",
+    "url": "https://thendbcatalyst.com/10077/news/quizlet-moves-many-popular-features-to-payment-plan",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Quizlet plans",
+    "url": "https://quizlet.com/upgrade",
+    "checked": "2026-12-30"
+  }
+}

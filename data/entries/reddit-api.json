@@ -1,0 +1,28 @@
+{
+  "id": "reddit-api",
+  "app": "Reddit",
+  "company": "Reddit",
+  "category": "Social",
+  "feature": "The API that ran third-party apps",
+  "status": "limited",
+  "changed": "2023-07-01",
+  "price": {
+    "amount": 0.24,
+    "per": "1,000 calls",
+    "note": "as quoted to the app Apollo in 2023. Reddit does not publish a price"
+  },
+  "plan": "Reddit data API",
+  "stillFree": "Small non-commercial tools, up to 100 requests a minute.",
+  "comment": "Apollo got a quote of about $20 million a year. Apollo is no longer with us.",
+  "promo": "BULK BUYERS PAY MORE!",
+  "source": {
+    "title": "gHacks",
+    "url": "https://www.ghacks.net/2023/06/01/reddit-may-ask-an-app-developer-to-pay-20-million-a-year-for-api-access-is-this-the-end-of-third-party-apps/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "gHacks",
+    "url": "https://www.ghacks.net/2023/06/01/reddit-may-ask-an-app-developer-to-pay-20-million-a-year-for-api-access-is-this-the-end-of-third-party-apps/",
+    "checked": "2026-12-30"
+  }
+}

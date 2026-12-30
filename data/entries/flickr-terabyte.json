@@ -1,0 +1,29 @@
+{
+  "id": "flickr-terabyte",
+  "app": "Flickr",
+  "company": "SmugMug",
+  "category": "Storage",
+  "feature": "A free terabyte for photos",
+  "status": "limited",
+  "freeSince": "2013",
+  "changed": "2019-01-08",
+  "price": {
+    "amount": 96,
+    "per": "year",
+    "note": "before any sale discount"
+  },
+  "plan": "Flickr Pro",
+  "stillFree": "1,000 photos and videos.",
+  "comment": "One terabyte became one thousand photos. That is not how conversion works.",
+  "promo": "SHRINK RAY SPECIAL!",
+  "source": {
+    "title": "Flickr blog",
+    "url": "https://blog.flickr.net/en/2018/11/01/changing-flickr-free-accounts-1000-photos/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Flickr plans",
+    "url": "https://www.flickr.com/account/upgrade/pro",
+    "checked": "2026-12-30"
+  }
+}

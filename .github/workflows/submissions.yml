@@ -1,0 +1,57 @@
+name: Check a submission
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: submissions
+  cancel-in-progress: false
+jobs:
+  submission:
+    # Only the form (it contains these headings). Labels can only be added by people who manage the repo.
+    if: >-
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.body, '### Link that proves the change') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'approved')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+      SAVE: ${{ github.event.action == 'labeled' && '--save' || '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check it
+        id: check
+        run: node scripts/submission.mjs $SAVE
+      - name: Reply
+        run: |
+          gh label create approved --color 1a7f37 --description "Put this on the shelf" 2>/dev/null || true
+          old=$(gh api "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" --paginate --jq '.[] | select(.user.login == "github-actions[bot]") | select(.body | startswith("<!-- shelf-check -->")) | .id' | tail -1)
+          if [ -n "$old" ]; then gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$old" -F body=@reply.md > /dev/null
+          else gh issue comment "$NUMBER" --body-file reply.md; fi
+          rm reply.md
+      - name: Put it on the shelf
+        if: env.SAVE == '--save' && steps.check.outputs.ok == 'true'
+        env:
+          ID: ${{ steps.check.outputs.id }}
+        run: |
+          npm run check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "data/entries/$ID.json"
+          git commit -m "Add $ID (#$NUMBER)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run publish.yml --ref main
+          gh issue close "$NUMBER" --reason completed
+      - name: Take the label off if it failed
+        if: env.SAVE == '--save' && steps.check.outputs.ok != 'true'
+        run: gh issue edit "$NUMBER" --remove-label approved

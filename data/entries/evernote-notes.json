@@ -1,0 +1,28 @@
+{
+  "id": "evernote-notes",
+  "app": "Evernote",
+  "company": "Bending Spoons",
+  "category": "Notes and writing",
+  "feature": "More than 50 notes",
+  "status": "limited",
+  "changed": "2023-12-04",
+  "price": {
+    "amount": 99,
+    "per": "year",
+    "note": "$8.25 a month, Starter plan"
+  },
+  "plan": "Evernote Starter",
+  "stillFree": "50 notes and one notebook. It was 100,000 notes and 250 notebooks.",
+  "comment": "Note 51: find another notes app.",
+  "promo": "99.95% FEWER NOTES!",
+  "source": {
+    "title": "Tom's Guide",
+    "url": "https://www.tomsguide.com/news/evernotes-controversial-free-plan-limits-have-users-looking-for-alternatives",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Evernote plans",
+    "url": "https://evernote.com/compare-plans",
+    "checked": "2026-12-30"
+  }
+}

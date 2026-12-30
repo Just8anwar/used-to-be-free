@@ -1,0 +1,29 @@
+{
+  "id": "snapchat-memories",
+  "app": "Snapchat",
+  "company": "Snap",
+  "category": "Social",
+  "feature": "Unlimited Memories",
+  "status": "limited",
+  "freeSince": "2016",
+  "changed": "2025-09-26",
+  "price": {
+    "amount": 1.99,
+    "per": "month",
+    "note": "for 100 GB"
+  },
+  "plan": "Snapchat Memories Storage",
+  "stillFree": "The first 5 GB. Anything over got 12 months of grace.",
+  "comment": "The app famous for deleting photos now charges to keep them.",
+  "promo": "MEMORIES BY THE KILO!",
+  "source": {
+    "title": "Dawn Images",
+    "url": "https://images.dawn.com/news/amp/1194224",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id447188370",
+    "checked": "2026-12-30"
+  }
+}

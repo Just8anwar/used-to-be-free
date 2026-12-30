@@ -1,0 +1,29 @@
+{
+  "id": "google-photos-unlimited",
+  "app": "Google Photos",
+  "company": "Google",
+  "category": "Storage",
+  "feature": "Unlimited photo storage",
+  "status": "limited",
+  "changed": "2021-06-01",
+  "price": {
+    "amount": 1.99,
+    "per": "month",
+    "note": "for 100 GB"
+  },
+  "plan": "Google One 100 GB",
+  "stillFree": "15 GB, shared with your Gmail and Drive.",
+  "comment": "They waited until your whole childhood was uploaded.",
+  "promo": "NOW IN FINITE SIZES!",
+  "featured": true,
+  "source": {
+    "title": "Google blog",
+    "url": "https://blog.google/products/photos/storage-changes/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id1451784328",
+    "checked": "2026-12-30"
+  }
+}

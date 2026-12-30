@@ -1,0 +1,27 @@
+{
+  "id": "crunchyroll-free-streaming",
+  "app": "Crunchyroll",
+  "company": "Sony",
+  "category": "Streaming",
+  "feature": "Free anime with ads",
+  "status": "paid",
+  "changed": "2025-12-31",
+  "price": {
+    "amount": 9.99,
+    "per": "month"
+  },
+  "plan": "Crunchyroll Fan",
+  "stillFree": "Nothing on the app itself.",
+  "comment": "Your power level has insufficient funds.",
+  "promo": "FINAL EPISODE SALE!",
+  "source": {
+    "title": "Anime News Network",
+    "url": "https://www.animenewsnetwork.com/.231838",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id329913454",
+    "checked": "2026-12-30"
+  }
+}

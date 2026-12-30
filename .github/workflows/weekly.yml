@@ -1,0 +1,30 @@
+name: Weekly shelf check
+on:
+  schedule:
+    - cron: '23 7 * * 1' # Mondays
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TITLE: Weekly shelf check
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - id: links
+        run: npm run links
+      - name: Tell the shop manager
+        env:
+          PROBLEMS: ${{ steps.links.outputs.problems }}
+        run: |
+          n=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)
+          if [ "$PROBLEMS" = "0" ]; then
+            if [ -n "$n" ]; then gh issue close "$n" --comment "All fixed. Nice."; fi
+          elif [ -n "$n" ]; then gh issue edit "$n" --body-file shelf-report.md
+          else gh issue create --title "$TITLE" --body-file shelf-report.md; fi

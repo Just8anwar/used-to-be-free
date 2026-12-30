@@ -1,0 +1,28 @@
+{
+  "id": "plex-remote-streaming",
+  "app": "Plex",
+  "company": "Plex",
+  "category": "Streaming",
+  "feature": "Watching your own videos away from home",
+  "status": "paid",
+  "changed": "2025-04-29",
+  "price": {
+    "amount": 2.99,
+    "per": "month",
+    "note": "or $29.99 a year"
+  },
+  "plan": "Plex Remote Watch Pass",
+  "stillFree": "Watching at home, plus your own music and photos anywhere.",
+  "comment": "Your files, your server, your internet. Their invoice.",
+  "promo": "BRING YOUR OWN EVERYTHING!",
+  "source": {
+    "title": "Plex support",
+    "url": "https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Android Authority",
+    "url": "https://www.androidauthority.com/plex-remote-watch-pass-price-increase-3663060/",
+    "checked": "2026-12-28"
+  }
+}

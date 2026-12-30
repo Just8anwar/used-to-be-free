@@ -1,0 +1,28 @@
+{
+  "id": "dropbox-devices",
+  "app": "Dropbox",
+  "company": "Dropbox",
+  "category": "Storage",
+  "feature": "Using more than three devices",
+  "status": "limited",
+  "changed": "2019-03",
+  "price": {
+    "amount": 11.99,
+    "per": "month",
+    "note": "cheaper if you pay yearly"
+  },
+  "plan": "Dropbox Plus",
+  "stillFree": "Three devices. Older accounts keep the ones linked before March 2019.",
+  "comment": "Phone, laptop, work laptop, regret.",
+  "promo": "LIMIT 3 PER CUSTOMER!",
+  "source": {
+    "title": "Dropbox help centre",
+    "url": "https://help.dropbox.com/account-access/computer-limit",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Dropbox plans",
+    "url": "https://www.dropbox.com/plans?billing=monthly",
+    "checked": "2026-12-30"
+  }
+}

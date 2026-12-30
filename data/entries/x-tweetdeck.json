@@ -1,0 +1,28 @@
+{
+  "id": "x-tweetdeck",
+  "app": "TweetDeck",
+  "company": "X Corp",
+  "category": "Social",
+  "feature": "The whole app",
+  "status": "paid",
+  "changed": "2023-08-15",
+  "price": {
+    "amount": 40,
+    "per": "month",
+    "note": "now called X Pro, only in Premium+"
+  },
+  "plan": "X Premium+",
+  "stillFree": "Opening several browser tabs next to each other.",
+  "comment": "Columns. They are charging for columns.",
+  "promo": "PREMIUM RECTANGLES!",
+  "source": {
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/2023/08/15/x-formerly-twitter-makes-x-pro-formerly-tweetdeck-a-subscriber-only-product/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "X help centre",
+    "url": "https://help.x.com/en/using-x/x-premium",
+    "checked": "2026-12-30"
+  }
+}

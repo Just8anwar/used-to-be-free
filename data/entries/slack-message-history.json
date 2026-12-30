@@ -1,0 +1,28 @@
+{
+  "id": "slack-message-history",
+  "app": "Slack",
+  "company": "Salesforce",
+  "category": "Work and meetings",
+  "feature": "Your old messages",
+  "status": "limited",
+  "changed": "2024-08-26",
+  "price": {
+    "amount": 8.75,
+    "per": "user a month",
+    "note": "or $7.25 paid yearly"
+  },
+  "plan": "Slack Pro",
+  "stillFree": "The last 90 days. Anything older than a year gets deleted.",
+  "comment": "Somewhere in there was the wifi password.",
+  "promo": "BEST BEFORE: 90 DAYS!",
+  "source": {
+    "title": "Slack help centre",
+    "url": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Slack pricing",
+    "url": "https://slack.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

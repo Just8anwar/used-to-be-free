@@ -1,0 +1,29 @@
+{
+  "id": "myfitnesspal-barcode-scanner",
+  "app": "MyFitnessPal",
+  "company": "MyFitnessPal",
+  "category": "Health and fitness",
+  "feature": "Barcode scanner",
+  "status": "paid",
+  "changed": "2022-10-01",
+  "price": {
+    "amount": 19.99,
+    "per": "month",
+    "note": "or $79.99 a year"
+  },
+  "plan": "MyFitnessPal Premium",
+  "stillFree": "Typing in every ingredient by hand.",
+  "comment": "Your phone camera still works. It just needs a subscription to look at cereal.",
+  "promo": "NOW WITH LESS SCANNING!",
+  "featured": true,
+  "source": {
+    "title": "Digital Trends",
+    "url": "https://digitaltrends.com/phones/myfitnesspal-barcode-scanning-not-free-premium-subscription",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id341232718",
+    "checked": "2026-12-30"
+  }
+}

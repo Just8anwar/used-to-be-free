@@ -1,0 +1,28 @@
+{
+  "id": "strava-segment-leaderboards",
+  "app": "Strava",
+  "company": "Strava",
+  "category": "Health and fitness",
+  "feature": "Full segment leaderboards",
+  "status": "limited",
+  "changed": "2020-05",
+  "price": {
+    "amount": 11.99,
+    "per": "month",
+    "note": "or $79.99 a year"
+  },
+  "plan": "Strava subscription",
+  "stillFree": "When it changed, free users kept the all-time top 10 and the women's top 10.",
+  "comment": "Finding out you are 4,812th is now a premium experience.",
+  "promo": "NOW 90% FEWER RIVALS!",
+  "source": {
+    "title": "DC Rainmaker",
+    "url": "https://www.dcrainmaker.com/2020/05/strava-cuts-off-leaderboard-for-free-users-reduces-3rd-party-apps-for-all-and-more.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Strava pricing",
+    "url": "https://www.strava.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "heroku-free-dynos",
+  "app": "Heroku",
+  "company": "Salesforce",
+  "category": "Developer tools",
+  "feature": "Free app hosting",
+  "status": "paid",
+  "changed": "2022-11-28",
+  "price": {
+    "amount": 5,
+    "per": "month",
+    "note": "for Eco dynos, databases cost extra"
+  },
+  "plan": "Heroku Eco dynos",
+  "stillFree": "Nothing. The free plans were removed.",
+  "comment": "A generation of student projects went to sleep and never woke up.",
+  "promo": "EVERYTHING MUST GO!",
+  "source": {
+    "title": "Heroku blog",
+    "url": "https://www.heroku.com/blog/next-chapter/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Heroku pricing",
+    "url": "https://www.heroku.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

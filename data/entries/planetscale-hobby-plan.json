@@ -1,0 +1,28 @@
+{
+  "id": "planetscale-hobby-plan",
+  "app": "PlanetScale",
+  "company": "PlanetScale",
+  "category": "Developer tools",
+  "feature": "Free database plan",
+  "status": "paid",
+  "changed": "2024-04-08",
+  "price": {
+    "amount": 5,
+    "per": "month",
+    "note": "for the smallest database"
+  },
+  "plan": "PlanetScale single node",
+  "stillFree": "Nothing. The Hobby plan was retired.",
+  "comment": "DROP TABLE free_users;",
+  "promo": "CLEARANCE: ALL ROWS!",
+  "source": {
+    "title": "PlanetScale blog",
+    "url": "https://planetscale.com/blog/planetscale-forever",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "PlanetScale pricing",
+    "url": "https://planetscale.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

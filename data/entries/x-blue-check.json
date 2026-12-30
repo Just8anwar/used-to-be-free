@@ -1,0 +1,30 @@
+{
+  "id": "x-blue-check",
+  "app": "X (Twitter)",
+  "company": "X Corp",
+  "category": "Social",
+  "feature": "The blue check",
+  "status": "paid",
+  "changed": "2023-04-01",
+  "price": {
+    "amount": 8,
+    "per": "month",
+    "note": "on the web"
+  },
+  "plan": "X Premium",
+  "coveredBy": "X Premium+",
+  "stillFree": "Being yourself, unverified.",
+  "comment": "It used to prove who you were. Now it proves you have a card.",
+  "promo": "STATUS, NOW IN AISLE 8!",
+  "featured": true,
+  "source": {
+    "title": "X help centre",
+    "url": "https://help.x.com/en/managing-your-account/legacy-verification-policy",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "X help centre",
+    "url": "https://help.x.com/en/using-x/x-premium",
+    "checked": "2026-12-30"
+  }
+}
