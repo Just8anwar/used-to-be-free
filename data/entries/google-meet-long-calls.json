@@ -1,0 +1,28 @@
+{
+  "id": "google-meet-long-calls",
+  "app": "Google Meet",
+  "company": "Google",
+  "category": "Work and meetings",
+  "feature": "Group calls over an hour",
+  "status": "limited",
+  "changed": "2021-07-01",
+  "price": {
+    "amount": 7,
+    "per": "user a month",
+    "note": "Business Starter, before promotions"
+  },
+  "plan": "Google Workspace Starter",
+  "stillFree": "60 minutes for groups, 24 hours for two people.",
+  "comment": "Everyone gets a five minute warning, like closing time at a pub.",
+  "promo": "LAST CALL AT 60 MINUTES!",
+  "source": {
+    "title": "MobileSyrup",
+    "url": "https://mobilesyrup.com/2021/07/13/google-meet-implements-60-minute-group-video-call-limit-for-free-accounts/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Google Workspace pricing",
+    "url": "https://workspace.google.com/pricing",
+    "checked": "2026-10-27"
+  }
+}

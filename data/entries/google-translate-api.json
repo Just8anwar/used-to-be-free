@@ -1,0 +1,27 @@
+{
+  "id": "google-translate-api",
+  "app": "Google Translate API",
+  "company": "Google",
+  "category": "Developer tools",
+  "feature": "Free translation for your own app",
+  "status": "limited",
+  "changed": "2011-12-01",
+  "price": {
+    "amount": 20,
+    "per": "million characters"
+  },
+  "plan": "Google Cloud Translation",
+  "stillFree": "The first 500,000 characters each month, and the normal website.",
+  "comment": "How do you say \"invoice\" in 100 languages? For $20 they will tell you.",
+  "promo": "FREE, LOST IN TRANSLATION!",
+  "source": {
+    "title": "Google Code blog",
+    "url": "https://googlecode.blogspot.com/2011/08/paid-version-of-google-translate-api.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Google Cloud pricing",
+    "url": "https://cloud.google.com/translate/pricing",
+    "checked": "2026-12-30"
+  }
+}

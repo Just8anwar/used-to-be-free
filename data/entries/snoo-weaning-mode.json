@@ -1,0 +1,28 @@
+{
+  "id": "snoo-weaning-mode",
+  "app": "Snoo",
+  "company": "Happiest Baby",
+  "category": "Smart home",
+  "feature": "Weaning mode and sleep log",
+  "status": "extra",
+  "changed": "2024-07-15",
+  "price": {
+    "amount": 24.99,
+    "per": "month"
+  },
+  "plan": "Happiest Baby Premium",
+  "stillFree": "Basic rocking. Buying it new includes nine months of Premium.",
+  "comment": "A $1,700 bed with a subscription. The baby cannot read yet, luckily.",
+  "promo": "SLEEP LIKE A CUSTOMER!",
+  "featured": true,
+  "source": {
+    "title": "The Star",
+    "url": "https://www.thestar.com.my/tech/tech-news/2024/08/19/parents-rage-against-new-fee-to-keep-their-smart-bassinets-smart",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Happiest Baby",
+    "url": "https://happiestbaby.com/blogs/snoo/premium-app-features",
+    "checked": "2026-12-30"
+  }
+}

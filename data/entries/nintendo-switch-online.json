@@ -1,0 +1,28 @@
+{
+  "id": "nintendo-switch-online",
+  "app": "Nintendo Switch",
+  "company": "Nintendo",
+  "category": "Games",
+  "feature": "Playing online",
+  "status": "paid",
+  "changed": "2018",
+  "price": {
+    "amount": 19.99,
+    "per": "year",
+    "note": "or $3.99 for a single month at launch"
+  },
+  "plan": "Nintendo Switch Online",
+  "stillFree": "Handing a friend the other Joy-Con.",
+  "comment": "It was free until the paid service was ready. The blue shell always finds you.",
+  "promo": "WARIO PRICING!",
+  "source": {
+    "title": "Anime News Network",
+    "url": "https://www.animenewsnetwork.com/news/2018-01-03/nintendo-italy-briefly-listed-switch-online-service-with-fall-2018-release/.126001",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Nintendo",
+    "url": "https://www.nintendo.com/us/online/",
+    "checked": "2026-12-30"
+  }
+}

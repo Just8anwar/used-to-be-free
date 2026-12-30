@@ -1,0 +1,28 @@
+{
+  "id": "bitly-clean-links",
+  "app": "Bitly",
+  "company": "Bitly",
+  "category": "Work and meetings",
+  "feature": "Links that go straight to the page",
+  "status": "limited",
+  "changed": "2025",
+  "price": {
+    "amount": 120,
+    "per": "year",
+    "note": "Core plan"
+  },
+  "plan": "Bitly Core",
+  "stillFree": "Free links still work, after a preview page that may show ads.",
+  "comment": "A link shortener that makes the trip longer.",
+  "promo": "NOW WITH EXTRA STOPS!",
+  "source": {
+    "title": "Webdesigner Depot",
+    "url": "https://webdesignerdepot.com/goodbye-bit-ly-new-preview-page-is-a-major-step-back/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Bitly pricing",
+    "url": "https://bitly.com/pages/pricing/",
+    "checked": "2026-12-30"
+  }
+}

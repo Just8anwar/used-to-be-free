@@ -1,0 +1,28 @@
+{
+  "id": "komoot-device-sync",
+  "app": "Komoot",
+  "company": "Bending Spoons",
+  "category": "Travel and maps",
+  "feature": "Sending routes to your bike computer",
+  "status": "extra",
+  "changed": "2025-02-27",
+  "price": {
+    "amount": 4.99,
+    "per": "month",
+    "note": "or $59.99 a year"
+  },
+  "plan": "Komoot Premium",
+  "stillFree": "Accounts that bought a map before the change keep it.",
+  "comment": "It used to come with a one-time map. Now the hill has a toll.",
+  "promo": "UPHILL PRICING!",
+  "source": {
+    "title": "DC Rainmaker",
+    "url": "https://dcrainmaker.com/2025/03/komoots-expanded-paywalls-trying-to-make-sense-of-it.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id447374873",
+    "checked": "2026-12-30"
+  }
+}

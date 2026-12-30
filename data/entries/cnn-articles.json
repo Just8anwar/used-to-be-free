@@ -1,0 +1,28 @@
+{
+  "id": "cnn-articles",
+  "app": "CNN",
+  "company": "Warner Bros. Discovery",
+  "category": "News",
+  "feature": "Reading as many articles as you like",
+  "status": "limited",
+  "changed": "2024-10-01",
+  "price": {
+    "amount": 3.99,
+    "per": "month",
+    "note": "or $29.99 a year"
+  },
+  "plan": "CNN subscription",
+  "stillFree": "The homepage, live stories and videos.",
+  "comment": "Breaking news: you have run out of news.",
+  "promo": "HEADLINES ONLY!",
+  "source": {
+    "title": "CNN",
+    "url": "https://www.cnn.com/2024/10/01/media/cnn-launch-digital-subscription-paywall/index.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id331786748",
+    "checked": "2026-12-30"
+  }
+}

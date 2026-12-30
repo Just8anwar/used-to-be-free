@@ -1,0 +1,28 @@
+{
+  "id": "fluent-assertions-license",
+  "app": "Fluent Assertions",
+  "company": "Xceed",
+  "category": "Developer tools",
+  "feature": "Free use at work",
+  "status": "limited",
+  "changed": "2025-01",
+  "price": {
+    "amount": 129.95,
+    "per": "year",
+    "note": "per developer, Standard license"
+  },
+  "plan": "Fluent Assertions license",
+  "stillFree": "Version 7 and older, plus non-commercial use.",
+  "comment": "invoice.Should().NotBeNull();",
+  "promo": "ASSERTIVE NEW PRICE!",
+  "source": {
+    "title": "GitHub discussion",
+    "url": "https://github.com/fluentassertions/fluentassertions/pull/2943",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Xceed store",
+    "url": "https://xceed.com/products/unit-testing/fluent-assertions/",
+    "checked": "2026-12-30"
+  }
+}

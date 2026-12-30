@@ -1,0 +1,28 @@
+{
+  "id": "x-api-access",
+  "app": "Twitter API",
+  "company": "X Corp",
+  "category": "Developer tools",
+  "feature": "Free access for apps and bots",
+  "status": "paid",
+  "changed": "2023",
+  "price": {
+    "amount": 0.005,
+    "per": "post read",
+    "note": "you buy credits first"
+  },
+  "plan": "X API credits",
+  "stillFree": "Reading the documentation.",
+  "comment": "Thousands of tiny useful bots died so the big useless ones could live.",
+  "promo": "PAY PER TWEET!",
+  "source": {
+    "title": "Engadget",
+    "url": "https://www.engadget.com/twitter-shutting-off-free-api-prepare-174340770.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "X API docs",
+    "url": "https://docs.x.com/x-api/getting-started/pricing",
+    "checked": "2026-12-30"
+  }
+}

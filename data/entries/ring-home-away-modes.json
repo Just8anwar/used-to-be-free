@@ -1,0 +1,29 @@
+{
+  "id": "ring-home-away-modes",
+  "app": "Ring",
+  "company": "Amazon",
+  "category": "Smart home",
+  "feature": "Home and Away modes",
+  "status": "extra",
+  "changed": "2023-03-29",
+  "price": {
+    "amount": 4.99,
+    "per": "month",
+    "note": "one device, Ring Solo"
+  },
+  "plan": "Ring Solo",
+  "stillFree": "Motion alerts and talking through the doorbell.",
+  "comment": "Your doorbell knows you are out. It would like to discuss terms.",
+  "promo": "DING DONG, PAY UP!",
+  "featured": true,
+  "source": {
+    "title": "TechRadar",
+    "url": "https://techradar.com/news/your-ring-camera-features-are-about-to-change-and-not-in-a-good-way",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Ring plans",
+    "url": "https://ring.com/plans",
+    "checked": "2026-12-30"
+  }
+}

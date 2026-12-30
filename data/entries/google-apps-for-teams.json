@@ -1,0 +1,28 @@
+{
+  "id": "google-apps-for-teams",
+  "app": "Google Workspace",
+  "company": "Google",
+  "category": "Work and meetings",
+  "feature": "Free Google Apps for bigger teams",
+  "status": "paid",
+  "changed": "2011-05-10",
+  "price": {
+    "amount": 7,
+    "per": "user a month",
+    "note": "Business Starter, before promotions"
+  },
+  "plan": "Google Workspace Starter",
+  "stillFree": "At the change, teams of 10 or fewer. That door closed later too.",
+  "comment": "You hired employee number eleven. They cost more than you think.",
+  "promo": "HIRE 11, PAY FOR 11!",
+  "source": {
+    "title": "Google Cloud blog",
+    "url": "https://cloud.googleblog.com/2011/04/helping-small-businesses-start-and.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Google Workspace pricing",
+    "url": "https://workspace.google.com/pricing",
+    "checked": "2026-10-27"
+  }
+}

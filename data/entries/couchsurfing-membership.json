@@ -1,0 +1,29 @@
+{
+  "id": "couchsurfing-membership",
+  "app": "Couchsurfing",
+  "company": "Couchsurfing",
+  "category": "Travel and maps",
+  "feature": "The whole website",
+  "status": "paid",
+  "changed": "2020-05-14",
+  "price": {
+    "amount": 4.99,
+    "per": "month",
+    "note": "or $19.99 a year"
+  },
+  "plan": "Couchsurfing contribution",
+  "stillFree": "Asking your cousin.",
+  "comment": "The couch is still free. The door now has a coin slot.",
+  "promo": "CUSHIONS NOT INCLUDED!",
+  "featured": true,
+  "source": {
+    "title": "Indie Voyager",
+    "url": "https://www.indievoyager.com/2020/05/couchsurfing-is-not-longer-free-and-heres-why.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id525642917",
+    "checked": "2026-12-30"
+  }
+}

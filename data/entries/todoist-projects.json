@@ -1,0 +1,28 @@
+{
+  "id": "todoist-projects",
+  "app": "Todoist",
+  "company": "Doist",
+  "category": "Work and meetings",
+  "feature": "More than five projects",
+  "status": "limited",
+  "changed": "2021-04",
+  "price": {
+    "amount": 6.99,
+    "per": "month",
+    "note": "or $59.99 a year"
+  },
+  "plan": "Todoist Pro",
+  "stillFree": "Five projects. It used to be 80.",
+  "comment": "To do: finish something so you can start something.",
+  "promo": "94% FEWER AMBITIONS!",
+  "source": {
+    "title": "Zapier blog",
+    "url": "https://zapier.com/blog/free-todoist-account-five-project-limit",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id572688855",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "evernote-device-sync",
+  "app": "Evernote",
+  "company": "Bending Spoons",
+  "category": "Notes and writing",
+  "feature": "Syncing to a second device",
+  "status": "limited",
+  "changed": "2024-08-06",
+  "price": {
+    "amount": 99,
+    "per": "year",
+    "note": "Starter plan, up to three devices"
+  },
+  "plan": "Evernote Starter",
+  "stillFree": "One device at a time. Choose wisely.",
+  "comment": "A sync app that does not sync is just a diary.",
+  "promo": "NOW IN SINGLES!",
+  "source": {
+    "title": "Evernote blog",
+    "url": "https://evernote.com/blog/free-limit-changes-august-2024",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Evernote plans",
+    "url": "https://evernote.com/compare-plans",
+    "checked": "2026-12-30"
+  }
+}

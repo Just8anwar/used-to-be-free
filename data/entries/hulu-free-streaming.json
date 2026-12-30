@@ -1,0 +1,28 @@
+{
+  "id": "hulu-free-streaming",
+  "app": "Hulu",
+  "company": "Disney",
+  "category": "Streaming",
+  "feature": "Free TV episodes with ads",
+  "status": "paid",
+  "changed": "2016-08",
+  "price": {
+    "amount": 12.49,
+    "per": "month",
+    "note": "and it still has ads"
+  },
+  "plan": "Hulu with ads",
+  "stillFree": "Nothing on Hulu itself.",
+  "comment": "They removed the free part and kept the ads. Impressive aim.",
+  "promo": "SAME ADS, NOW $12.49!",
+  "source": {
+    "title": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/hulu-end-free-tv-service-917917",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id376510438",
+    "checked": "2026-12-30"
+  }
+}

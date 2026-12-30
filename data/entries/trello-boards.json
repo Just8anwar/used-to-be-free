@@ -1,0 +1,28 @@
+{
+  "id": "trello-boards",
+  "app": "Trello",
+  "company": "Atlassian",
+  "category": "Work and meetings",
+  "feature": "More than 10 team boards",
+  "status": "limited",
+  "changed": "2019-03-19",
+  "price": {
+    "amount": 6,
+    "per": "user a month",
+    "note": "or $5 paid yearly"
+  },
+  "plan": "Trello Standard",
+  "stillFree": "10 boards and unlimited cards.",
+  "comment": "Drag \"pay for Trello\" from Doing to Done.",
+  "promo": "FLAT-PACK, 10 BOARDS MAX!",
+  "source": {
+    "title": "VentureBeat",
+    "url": "https://venturebeat.com/2019/03/19/trello-limits-free-users-to-10-boards-rolls-out-enterprise-automations-and-admin-controls/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Trello pricing",
+    "url": "https://trello.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

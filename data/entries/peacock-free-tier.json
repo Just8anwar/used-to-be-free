@@ -1,0 +1,28 @@
+{
+  "id": "peacock-free-tier",
+  "app": "Peacock",
+  "company": "Comcast",
+  "category": "Streaming",
+  "feature": "Free plan with ads",
+  "status": "paid",
+  "changed": "2023-01-31",
+  "price": {
+    "amount": 8.99,
+    "per": "month",
+    "note": "Peacock Select, the cheapest plan"
+  },
+  "plan": "Peacock Select",
+  "stillFree": "Nothing for new customers. People already on the free plan kept it at the time.",
+  "comment": "The Office was free at your actual office too.",
+  "promo": "FEATHERS SOLD SEPARATELY!",
+  "source": {
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/2023/01/31/peacock-kills-its-free-tier-option-for-new-customers/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id1508186374",
+    "checked": "2026-12-30"
+  }
+}

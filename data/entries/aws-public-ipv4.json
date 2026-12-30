@@ -1,0 +1,28 @@
+{
+  "id": "aws-public-ipv4",
+  "app": "AWS",
+  "company": "Amazon",
+  "category": "Developer tools",
+  "feature": "Public IPv4 addresses in use",
+  "status": "limited",
+  "changed": "2024-02-01",
+  "price": {
+    "amount": 0.005,
+    "per": "hour",
+    "note": "about $3.65 a month for each address"
+  },
+  "plan": "AWS public IPv4",
+  "stillFree": "750 hours a month in the first year. IPv6 costs nothing.",
+  "comment": "Four numbers and three dots, rented by the hour.",
+  "promo": "NUMBERS BY THE HOUR!",
+  "source": {
+    "title": "AWS News Blog",
+    "url": "https://aws.amazon.com/blogs/aws/new-aws-public-ipv4-address-charge-public-ip-insights/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "AWS News Blog",
+    "url": "https://aws.amazon.com/blogs/aws/new-aws-public-ipv4-address-charge-public-ip-insights/",
+    "checked": "2026-12-28"
+  }
+}

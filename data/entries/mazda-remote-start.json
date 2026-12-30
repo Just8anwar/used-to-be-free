@@ -1,0 +1,28 @@
+{
+  "id": "mazda-remote-start",
+  "app": "MyMazda",
+  "company": "Mazda",
+  "category": "Travel and maps",
+  "feature": "Starting your car from the app",
+  "status": "extra",
+  "changed": "2024",
+  "price": {
+    "amount": 10,
+    "per": "month",
+    "note": "or $120 a year"
+  },
+  "plan": "Mazda Connected Services",
+  "stillFree": "Walking to the car.",
+  "comment": "You own the car. You are renting the button.",
+  "promo": "WARM SEATS, COLD FEET!",
+  "source": {
+    "title": "Carscoops",
+    "url": "https://www.carscoops.com/2024/09/mazdas-remote-start-subscription-draws-ire-of-noted-right-to-repair-advocate/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Carscoops",
+    "url": "https://www.carscoops.com/2024/09/mazdas-remote-start-subscription-draws-ire-of-noted-right-to-repair-advocate/",
+    "checked": "2026-12-22"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "docker-desktop-at-work",
+  "app": "Docker Desktop",
+  "company": "Docker",
+  "category": "Developer tools",
+  "feature": "Free use at big companies",
+  "status": "limited",
+  "changed": "2021-08-31",
+  "price": {
+    "amount": 15,
+    "per": "user a month",
+    "note": "Team plan"
+  },
+  "plan": "Docker Team",
+  "stillFree": "Personal use, students, open source and small businesses.",
+  "comment": "It works on my machine. My machine now needs a purchase order.",
+  "promo": "WORKS ON MY INVOICE!",
+  "source": {
+    "title": "Docker press release",
+    "url": "https://www.docker.com/press-release/docker-updates-product-subscriptions/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Docker pricing",
+    "url": "https://www.docker.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

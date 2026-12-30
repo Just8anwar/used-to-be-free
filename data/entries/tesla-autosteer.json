@@ -1,0 +1,29 @@
+{
+  "id": "tesla-autosteer",
+  "app": "Tesla",
+  "company": "Tesla",
+  "category": "Travel and maps",
+  "feature": "Autosteer on new cars",
+  "status": "extra",
+  "changed": "2026-01-22",
+  "price": {
+    "amount": 99,
+    "per": "month",
+    "note": "Full Self-Driving (Supervised)"
+  },
+  "plan": "Tesla FSD",
+  "stillFree": "Cruise control. Cars bought earlier keep Autosteer.",
+  "comment": "The car can still steer. It is waiting for the payment to clear.",
+  "promo": "WHEEL SOLD SEPARATELY!",
+  "featured": true,
+  "source": {
+    "title": "Engadget",
+    "url": "https://www.engadget.com/transportation/evs/tesla-paywalls-lane-centering-on-new-model-3-and-model-y-purchases-184000707.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Engadget",
+    "url": "https://www.engadget.com/transportation/evs/tesla-paywalls-lane-centering-on-new-model-3-and-model-y-purchases-184000707.html",
+    "checked": "2026-11-18"
+  }
+}

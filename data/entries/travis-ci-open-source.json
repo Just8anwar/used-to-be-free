@@ -1,0 +1,28 @@
+{
+  "id": "travis-ci-open-source",
+  "app": "Travis CI",
+  "company": "Travis CI",
+  "category": "Developer tools",
+  "feature": "Unlimited builds for open source",
+  "status": "paid",
+  "changed": "2020-11-02",
+  "price": {
+    "amount": 15,
+    "per": "month",
+    "note": "usage-based plan"
+  },
+  "plan": "Travis CI usage plan",
+  "stillFree": "At the change, a one-time pack of trial credits.",
+  "comment": "Build status: failed to stay free.",
+  "promo": "BUILD NOW, PAY NOW!",
+  "source": {
+    "title": "Earthly blog",
+    "url": "https://earthly.dev/blog/migrating-from-travis/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Travis CI pricing",
+    "url": "https://www.travis-ci.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

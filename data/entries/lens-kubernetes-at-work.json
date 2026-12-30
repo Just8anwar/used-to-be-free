@@ -1,0 +1,28 @@
+{
+  "id": "lens-kubernetes-at-work",
+  "app": "Lens",
+  "company": "Mirantis",
+  "category": "Developer tools",
+  "feature": "Free use at big companies",
+  "status": "limited",
+  "changed": "2022-07-28",
+  "price": {
+    "amount": 30,
+    "per": "user a month",
+    "note": "or $25 paid yearly"
+  },
+  "plan": "Lens Plus",
+  "stillFree": "Personal use, and companies under $10 million.",
+  "comment": "See your whole cluster clearly, starting with its bill.",
+  "promo": "NOW IN SHARP FOCUS!",
+  "source": {
+    "title": "Mirantis blog",
+    "url": "https://www.mirantis.com/blog/lens-pro-vision-for-the-future-new-subscription-model-new-features-available",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Lens pricing",
+    "url": "https://lenshq.io/pricing/",
+    "checked": "2026-12-30"
+  }
+}

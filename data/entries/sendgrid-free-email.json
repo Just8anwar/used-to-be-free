@@ -1,0 +1,28 @@
+{
+  "id": "sendgrid-free-email",
+  "app": "SendGrid",
+  "company": "Twilio",
+  "category": "Developer tools",
+  "feature": "The free email plan",
+  "status": "paid",
+  "changed": "2025-05-27",
+  "price": {
+    "amount": 19.95,
+    "per": "month",
+    "note": "Essentials plan"
+  },
+  "plan": "SendGrid Essentials",
+  "stillFree": "A 60-day trial, then the silence of an empty inbox.",
+  "comment": "The free plan has been marked as spam.",
+  "promo": "RETURN TO SENDER!",
+  "source": {
+    "title": "Twilio changelog",
+    "url": "https://www.twilio.com/en-us/changelog/sendgrid-free-plan",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Twilio pricing",
+    "url": "https://www.twilio.com/en-us/products/email-api/pricing",
+    "checked": "2026-12-30"
+  }
+}

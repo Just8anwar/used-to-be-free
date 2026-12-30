@@ -1,0 +1,27 @@
+{
+  "id": "gitlab-ci-minutes",
+  "app": "GitLab",
+  "company": "GitLab",
+  "category": "Developer tools",
+  "feature": "More than 400 build minutes",
+  "status": "limited",
+  "changed": "2020-10-01",
+  "price": {
+    "amount": 10,
+    "per": "1,000 minutes"
+  },
+  "plan": "GitLab compute minutes",
+  "stillFree": "400 minutes a month for each top-level group.",
+  "comment": "Tests are still running. So is the meter.",
+  "promo": "MINUTES BY THE THOUSAND!",
+  "source": {
+    "title": "GitLab",
+    "url": "https://about.gitlab.com/releases/2020/09/01/ci-minutes-update-free-users/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "GitLab pricing",
+    "url": "https://about.gitlab.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

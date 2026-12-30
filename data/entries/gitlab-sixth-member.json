@@ -1,0 +1,28 @@
+{
+  "id": "gitlab-sixth-member",
+  "app": "GitLab",
+  "company": "GitLab",
+  "category": "Developer tools",
+  "feature": "A sixth person in your group",
+  "status": "limited",
+  "changed": "2022",
+  "price": {
+    "amount": 29,
+    "per": "user a month",
+    "note": "Premium plan"
+  },
+  "plan": "GitLab Premium",
+  "stillFree": "Five people per top-level group.",
+  "comment": "Group project of six? Someone was not doing anything anyway.",
+  "promo": "PARTY OF 5 OR LESS!",
+  "source": {
+    "title": "GitLab blog",
+    "url": "https://about.gitlab.com/blog/efficient-free-tier/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "GitLab pricing",
+    "url": "https://about.gitlab.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

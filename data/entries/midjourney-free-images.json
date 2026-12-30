@@ -1,0 +1,28 @@
+{
+  "id": "midjourney-free-images",
+  "app": "Midjourney",
+  "company": "Midjourney",
+  "category": "AI",
+  "feature": "Free trial images",
+  "status": "paid",
+  "changed": "2023-03-30",
+  "price": {
+    "amount": 10,
+    "per": "month",
+    "note": "or $96 a year"
+  },
+  "plan": "Midjourney Basic",
+  "stillFree": "Looking at what other people made.",
+  "comment": "A picture is worth a thousand words, or one Hamilton.",
+  "promo": "HANDS COST EXTRA!",
+  "source": {
+    "title": "Engadget",
+    "url": "https://www.engadget.com/midjourney-ends-free-trials-of-its-ai-image-generator-due-to-extraordinary-abuse-153853905.html",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Midjourney plans",
+    "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "yahoo-mail-terabyte",
+  "app": "Yahoo Mail",
+  "company": "Yahoo",
+  "category": "Storage",
+  "feature": "A free terabyte of email",
+  "status": "limited",
+  "changed": "2025",
+  "price": {
+    "amount": 1.99,
+    "per": "month",
+    "note": "for 100 GB"
+  },
+  "plan": "Yahoo Mail 100 GB",
+  "stillFree": "20 GB, which is still a lot of newsletters.",
+  "comment": "They found your 1TB of coupons and asked you to leave.",
+  "promo": "98% LESS INBOX!",
+  "source": {
+    "title": "Lowyat.net",
+    "url": "https://www.lowyat.net/2025/357139/yahoo-mail-drastically-cuts-down-free-storage-from-1tb-to-20gb/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id577586159",
+    "checked": "2026-12-30"
+  }
+}
