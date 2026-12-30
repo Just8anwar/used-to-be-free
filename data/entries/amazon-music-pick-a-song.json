@@ -1,0 +1,28 @@
+{
+  "id": "amazon-music-pick-a-song",
+  "app": "Amazon Music",
+  "company": "Amazon",
+  "category": "Music",
+  "feature": "Choosing which song to play",
+  "status": "extra",
+  "changed": "2022-11-01",
+  "price": {
+    "amount": 13.99,
+    "per": "month",
+    "note": "US App Store price"
+  },
+  "plan": "Amazon Music Unlimited",
+  "stillFree": "With Prime: 100 million songs, on shuffle.",
+  "comment": "You asked for Elvis. Amazon heard \"surprise me\".",
+  "promo": "100 MILLION WRONG SONGS!",
+  "source": {
+    "title": "Android Authority",
+    "url": "https://www.androidauthority.com/amazon-prime-music-free-3229717",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id510855668",
+    "checked": "2026-12-30"
+  }
+}

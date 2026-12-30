@@ -1,0 +1,28 @@
+{
+  "id": "peloton-second-hand-bikes",
+  "app": "Peloton",
+  "company": "Peloton",
+  "category": "Health and fitness",
+  "feature": "Setting up a second-hand bike",
+  "status": "extra",
+  "changed": "2024-08-22",
+  "price": {
+    "amount": 95,
+    "per": "once",
+    "note": "on top of the monthly membership"
+  },
+  "plan": "Peloton used equipment fee",
+  "stillFree": "Using it to dry your shirts.",
+  "comment": "The first owner stopped pedalling. The fees did not.",
+  "promo": "PRE-LOVED, RE-BILLED!",
+  "source": {
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/2024/08/23/peloton-adds-95-activation-fee-for-used-equipment",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/2024/08/23/peloton-adds-95-activation-fee-for-used-equipment",
+    "checked": "2026-12-19"
+  }
+}

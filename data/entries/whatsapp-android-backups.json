@@ -1,0 +1,28 @@
+{
+  "id": "whatsapp-android-backups",
+  "app": "WhatsApp backups",
+  "company": "Google",
+  "category": "Storage",
+  "feature": "Android backups that used no storage",
+  "status": "limited",
+  "changed": "2024-01",
+  "price": {
+    "amount": 1.99,
+    "per": "month",
+    "note": "for 100 GB of Google storage"
+  },
+  "plan": "Google One 100 GB",
+  "stillFree": "Backups that fit in your 15 GB, next to your email and photos.",
+  "comment": "Six years of good morning pictures from your aunt finally have a price.",
+  "promo": "CHATS BY THE GIGABYTE!",
+  "source": {
+    "title": "Android Central",
+    "url": "https://www.androidcentral.com/apps-software/google-just-made-a-huge-change-to-how-whatsapp-backups-work-on-android",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id1451784328",
+    "checked": "2026-12-30"
+  }
+}

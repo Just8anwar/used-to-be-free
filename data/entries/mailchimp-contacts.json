@@ -1,0 +1,28 @@
+{
+  "id": "mailchimp-contacts",
+  "app": "Mailchimp",
+  "company": "Intuit",
+  "category": "Work and meetings",
+  "feature": "A mailing list over 250 people",
+  "status": "limited",
+  "changed": "2026",
+  "price": {
+    "amount": 13,
+    "per": "month",
+    "note": "Essentials plan, 500 contacts"
+  },
+  "plan": "Mailchimp Essentials",
+  "stillFree": "250 contacts and 500 emails a month.",
+  "comment": "Your club got popular. Congratulations, that is a different price.",
+  "promo": "HALF THE FRIENDS!",
+  "source": {
+    "title": "ActiveCampaign blog",
+    "url": "https://www.activecampaign.com/blog/mailchimp-price-increase",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Mailchimp pricing",
+    "url": "https://mailchimp.com/pricing/marketing/",
+    "checked": "2026-12-30"
+  }
+}

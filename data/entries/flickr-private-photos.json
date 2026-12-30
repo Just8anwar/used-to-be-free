@@ -1,0 +1,28 @@
+{
+  "id": "flickr-private-photos",
+  "app": "Flickr",
+  "company": "SmugMug",
+  "category": "Photo and video",
+  "feature": "More than 50 private photos",
+  "status": "limited",
+  "changed": "2022-03-17",
+  "price": {
+    "amount": 96,
+    "per": "year",
+    "note": "before any sale discount"
+  },
+  "plan": "Flickr Pro",
+  "stillFree": "50 photos only you can see. The rest must face the public.",
+  "comment": "Privacy is a Pro feature. So is dignity.",
+  "promo": "50 SECRETS OR LESS!",
+  "source": {
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/2022/03/17/flickr-paywall-nsfw-photos/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Flickr plans",
+    "url": "https://www.flickr.com/account/upgrade/pro",
+    "checked": "2026-12-30"
+  }
+}

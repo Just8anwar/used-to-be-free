@@ -1,0 +1,30 @@
+{
+  "id": "solitaire-without-ads",
+  "app": "Solitaire",
+  "company": "Microsoft",
+  "category": "Games",
+  "feature": "Playing without ads",
+  "status": "limited",
+  "freeSince": "1990",
+  "changed": "2012",
+  "price": {
+    "amount": 19.99,
+    "per": "year",
+    "note": "or $2.99 a month"
+  },
+  "plan": "Solitaire Premium",
+  "stillFree": "The game itself, with ads.",
+  "comment": "Playing cards alone, now with a business model.",
+  "promo": "52 CARDS, ONE BILL!",
+  "featured": true,
+  "source": {
+    "title": "Dexerto",
+    "url": "https://www.dexerto.com/gaming/microsoft-charges-20-a-year-for-ad-free-solitaire-but-paying-players-say-the-ads-came-back-3436490/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Dexerto",
+    "url": "https://www.dexerto.com/gaming/microsoft-charges-20-a-year-for-ad-free-solitaire-but-paying-players-say-the-ads-came-back-3436490/",
+    "checked": "2026-12-27"
+  }
+}

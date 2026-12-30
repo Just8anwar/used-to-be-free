@@ -1,0 +1,28 @@
+{
+  "id": "onedrive-15-gb",
+  "app": "OneDrive",
+  "company": "Microsoft",
+  "category": "Storage",
+  "feature": "15 GB of free storage",
+  "status": "limited",
+  "changed": "2016-07",
+  "price": {
+    "amount": 1.99,
+    "per": "month",
+    "note": "Microsoft 365 Basic"
+  },
+  "plan": "Microsoft 365 Basic",
+  "stillFree": "5 GB. People who asked in time kept their 15 GB.",
+  "comment": "The cloud shrank. It was not the weather.",
+  "promo": "NOW 67% SMALLER!",
+  "source": {
+    "title": "Engadget",
+    "url": "https://www.engadget.com/2016/07/14/microsoft-one-drive-bye-bye-15gb-storage/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id477537958",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "amazon-prime-shared-shipping",
+  "app": "Amazon Prime",
+  "company": "Amazon",
+  "category": "Money and shopping",
+  "feature": "Sharing free shipping with family elsewhere",
+  "status": "extra",
+  "changed": "2025-10-01",
+  "price": {
+    "amount": 14.99,
+    "per": "month",
+    "note": "or $139 a year, for their own Prime"
+  },
+  "plan": "Amazon Prime",
+  "stillFree": "Sharing with people in your own home.",
+  "comment": "Mum has her own house, so Mum gets her own bill.",
+  "promo": "FREE SHIPPING, SOLD HERE!",
+  "source": {
+    "title": "Kiplinger",
+    "url": "https://www.kiplinger.com/personal-finance/online-shopping/amazon-prime-invitee-ends-oct",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "About Amazon",
+    "url": "https://aboutamazon.com/news/entertainment/prime-video-ultra-ad-free-streaming-subscription",
+    "checked": "2026-12-30"
+  }
+}

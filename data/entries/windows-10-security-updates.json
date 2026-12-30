@@ -1,0 +1,29 @@
+{
+  "id": "windows-10-security-updates",
+  "app": "Windows 10",
+  "company": "Microsoft",
+  "category": "Computers and phones",
+  "feature": "Security updates",
+  "status": "limited",
+  "changed": "2025-10-14",
+  "price": {
+    "amount": 30,
+    "per": "once",
+    "note": "free if you back up your settings to a Microsoft account"
+  },
+  "plan": "Windows 10 Extended Security Updates",
+  "stillFree": "Yes, if you sign in and back up your settings, or spend 1,000 Rewards points.",
+  "comment": "Nice PC you have there. Shame if something happened to it.",
+  "promo": "PROTECTION FOR SALE!",
+  "featured": true,
+  "source": {
+    "title": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/amp/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/amp/",
+    "checked": "2026-12-30"
+  }
+}

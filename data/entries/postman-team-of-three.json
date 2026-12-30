@@ -1,0 +1,28 @@
+{
+  "id": "postman-team-of-three",
+  "app": "Postman",
+  "company": "Postman",
+  "category": "Developer tools",
+  "feature": "Working with two teammates",
+  "status": "paid",
+  "changed": "2026-03",
+  "price": {
+    "amount": 19,
+    "per": "user a month",
+    "note": "Team plan, paid yearly"
+  },
+  "plan": "Postman Team",
+  "stillFree": "Working alone.",
+  "comment": "404: friends not found.",
+  "promo": "NOW SERVING ONE!",
+  "source": {
+    "title": "Postman docs",
+    "url": "https://learning.postman.com/docs/billing/about-plans.mdx",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Postman pricing",
+    "url": "https://www.postman.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

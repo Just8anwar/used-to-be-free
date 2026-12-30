@@ -1,0 +1,28 @@
+{
+  "id": "trello-eleventh-person",
+  "app": "Trello",
+  "company": "Atlassian",
+  "category": "Work and meetings",
+  "feature": "An eleventh person in your workspace",
+  "status": "limited",
+  "changed": "2024-05-20",
+  "price": {
+    "amount": 6,
+    "per": "user a month",
+    "note": "or $5 paid yearly"
+  },
+  "plan": "Trello Standard",
+  "stillFree": "10 people. With 11, the boards turn view-only.",
+  "comment": "One guest too many and the whole board freezes.",
+  "promo": "10 ITEMS OR FEWER!",
+  "source": {
+    "title": "Atlassian blog",
+    "url": "https://www.atlassian.com/blog/trello/new-collaborator-limits",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Trello pricing",
+    "url": "https://trello.com/pricing",
+    "checked": "2026-12-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "mailchimp-automation",
+  "app": "Mailchimp",
+  "company": "Intuit",
+  "category": "Work and meetings",
+  "feature": "Automatic welcome emails",
+  "status": "paid",
+  "changed": "2025-06-01",
+  "price": {
+    "amount": 13,
+    "per": "month",
+    "note": "Essentials plan, 500 contacts"
+  },
+  "plan": "Mailchimp Essentials",
+  "stillFree": "Welcoming every person by hand, like a hotel.",
+  "comment": "The robots went on strike until you paid them.",
+  "promo": "ROBOTS NOT INCLUDED!",
+  "source": {
+    "title": "EmailOctopus blog",
+    "url": "https://emailoctopus.com/blog/mailchimp-update-no-more-automated-email-on-free-plan",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Mailchimp pricing",
+    "url": "https://mailchimp.com/pricing/marketing/",
+    "checked": "2026-12-30"
+  }
+}

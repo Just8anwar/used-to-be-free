@@ -1,0 +1,28 @@
+{
+  "id": "automapper-license",
+  "app": "AutoMapper",
+  "company": "Lucky Penny Software",
+  "category": "Developer tools",
+  "feature": "Free use at bigger companies",
+  "status": "limited",
+  "changed": "2025-07-02",
+  "price": {
+    "amount": 50,
+    "per": "month",
+    "note": "cheapest commercial plan"
+  },
+  "plan": "AutoMapper commercial",
+  "stillFree": "Companies under $5 million a year, and the open source license.",
+  "comment": "Maps your wallet to their bank account in one line.",
+  "promo": "MAPPED TO A NEW PRICE!",
+  "source": {
+    "title": "Jimmy Bogard's blog",
+    "url": "https://www.jimmybogard.com/automapper-and-mediatr-commercial-editions-launch-today/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "AutoMapper",
+    "url": "https://automapper.io/",
+    "checked": "2026-12-30"
+  }
+}

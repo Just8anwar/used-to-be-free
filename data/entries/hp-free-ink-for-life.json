@@ -1,0 +1,29 @@
+{
+  "id": "hp-free-ink-for-life",
+  "app": "HP Instant Ink",
+  "company": "HP",
+  "category": "Computers and phones",
+  "feature": "\"Free ink for life\"",
+  "status": "paid",
+  "changed": "2020-12-26",
+  "price": {
+    "amount": 1.99,
+    "per": "month",
+    "note": "for 10 pages"
+  },
+  "plan": "HP Instant Ink",
+  "stillFree": "Nothing for new customers. After the outcry, existing members kept it.",
+  "comment": "Whose life? They never said whose life.",
+  "promo": "LIFETIME, NOW SHORTER!",
+  "featured": true,
+  "source": {
+    "title": "TechRadar",
+    "url": "https://techradar.com/news/hp-set-to-eliminate-free-instant-ink-tier-as-printing-as-a-subscription-takes-off",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "HP",
+    "url": "https://www.hp.com/us-en/subscriptions/instant-ink/faq.html",
+    "checked": "2026-12-30"
+  }
+}

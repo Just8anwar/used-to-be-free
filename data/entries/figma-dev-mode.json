@@ -1,0 +1,28 @@
+{
+  "id": "figma-dev-mode",
+  "app": "Figma",
+  "company": "Figma",
+  "category": "Design",
+  "feature": "Dev Mode",
+  "status": "paid",
+  "changed": "2024-01-31",
+  "price": {
+    "amount": 12,
+    "per": "user a month",
+    "note": "Dev seat, paid yearly"
+  },
+  "plan": "Figma Dev seat",
+  "stillFree": "Asking the designer what shade of blue that is.",
+  "comment": "It was a free beta. The bug they fixed was the word free.",
+  "promo": "BETA OUT, BILL IN!",
+  "source": {
+    "title": "Figma blog",
+    "url": "https://www.figma.com/blog/dev-mode-ga/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "Figma pricing",
+    "url": "https://www.figma.com/pricing/",
+    "checked": "2026-12-30"
+  }
+}

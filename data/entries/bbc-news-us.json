@@ -1,0 +1,28 @@
+{
+  "id": "bbc-news-us",
+  "app": "BBC News",
+  "company": "BBC",
+  "category": "News",
+  "feature": "Unlimited reading in the US",
+  "status": "limited",
+  "changed": "2025-06-26",
+  "price": {
+    "amount": 8.99,
+    "per": "month",
+    "note": "US readers only"
+  },
+  "plan": "BBC.com subscription",
+  "stillFree": "Some breaking news, World Service radio and a few newsletters.",
+  "comment": "No taxation without representation. A subscription is fine, though.",
+  "promo": "TEA NOT INCLUDED!",
+  "source": {
+    "title": "Press Gazette",
+    "url": "https://pressgazette.co.uk/paywalls/bbc-com-launches-dynamic-paywall-for-us-users/",
+    "checked": "2026-12-30"
+  },
+  "priceSource": {
+    "title": "US App Store listing",
+    "url": "https://apps.apple.com/us/app/id364147881",
+    "checked": "2026-12-30"
+  }
+}
