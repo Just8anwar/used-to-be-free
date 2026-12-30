@@ -11,12 +11,12 @@
     "per": "month"
   },
   "plan": "Reuters subscription",
-  "stillFree": "Registering. That used to be enough.",
-  "comment": "Breaking news: you.",
+  "stillFree": "A small number of articles a month.",
+  "comment": "Reuters started with carrier pigeons. The pigeons never asked for $4.",
   "promo": "FRESH NEWS, SLICED DAILY!",
   "source": {
-    "title": "London South East",
-    "url": "https://www.lse.co.uk/news/reuters-introduces-digital-subscriptions-for-1-a-week-d89vyys66twx7s8.html",
+    "title": "International Business Times",
+    "url": "https://www.ibtimes.com/reuters-paywall-global-new-content-3747529",
     "checked": "2026-12-30"
   },
   "priceSource": {
