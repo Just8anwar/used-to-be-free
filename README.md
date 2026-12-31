@@ -27,3 +27,7 @@ Then open http://localhost:4173. `npm test` runs the checks.
 Each deal is one small file in `data/entries/`. `build.mjs` turns them into plain HTML pages and draws a share image for each one. There is no framework and no database. GitHub builds and publishes the site every time something changes on `main`.
 
 Not connected to any company named on the site. Fonts: Alumni Sans, Libre Franklin and Sometype Mono, all under the SIL Open Font License (see `assets/fonts`).
+
+## Licence
+
+The code and entries are under the [MIT licence](LICENSE). The fonts keep their own licence.
